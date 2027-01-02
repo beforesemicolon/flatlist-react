@@ -35,16 +35,16 @@
   "overrides": {
     "ws": "8.23.4",
     "@jest/reporters": {
-      "glob": "15.0.14"
+      "glob": "15.0.21"
     },
     "jest-config": {
-      "glob": "15.0.14"
+      "glob": "15.0.21"
     },
     "jest-runtime": {
-      "glob": "15.0.14"
+      "glob": "15.0.21"
     },
     "test-exclude": {
-      "glob": "15.0.14",
+      "glob": "15.0.21",
       "minimatch": "11.0.25"
     },
     "nodemon": {

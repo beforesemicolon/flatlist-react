@@ -45,13 +45,13 @@
     },
     "test-exclude": {
       "glob": "15.0.21",
-      "minimatch": "11.0.25"
+      "minimatch": "11.0.33"
     },
     "nodemon": {
-      "minimatch": "11.0.25"
+      "minimatch": "11.0.33"
     },
     "eslint-plugin-import-x": {
-      "minimatch": "11.0.25"
+      "minimatch": "11.0.33"
     }
   },
   "devDependencies": {
